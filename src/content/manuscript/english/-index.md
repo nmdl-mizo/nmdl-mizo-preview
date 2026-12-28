@@ -63,7 +63,7 @@ draft: false
     submitted [**arxiv**](https://arxiv.org/abs/2611.09025)
 
 1.  **Y.R. Jin**, **L. Wong**, and **T. Mizoguchi**  
-    submitted
+    submitted [**Data**](https://doi.org/10.6084/m9.figshare.34519611)
 
 1.  KY. Liao, R. Senga, Y. Lin, **T. Mizoguchi**, K. Suenaga  
     submitted
